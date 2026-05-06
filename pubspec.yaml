@@ -1,0 +1,28 @@
+name: tarddi
+description: MVP for realtime shuttle bus tracking with passenger, driver, and admin experiences.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cloud_firestore: any
+  firebase_auth: any
+  firebase_core: any
+  firebase_messaging: any
+  geolocator: any
+  google_maps_flutter: any
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
